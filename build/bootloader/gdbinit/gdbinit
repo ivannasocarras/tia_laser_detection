@@ -1,0 +1,2 @@
+source C:/Users/ivann/seniordesign/target_board_firmware/build/bootloader/gdbinit/symbols
+source C:/Users/ivann/seniordesign/target_board_firmware/build/bootloader/gdbinit/connect

@@ -1,0 +1,735 @@
+Command: C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ivann\esp\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\ivann\seniordesign\target_board_firmware\build\TargetBoardFirmware.elf C:\Users\ivann\seniordesign\target_board_firmware\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ivann\esp\esp-idf\tools\idf.py' '-p' 'COM3'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Nov 15 2025 20:39:42[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a79ch ( 42908) map[0m
+[0;32mI (103) esp_image: segment 1: paddr=0001a7c4 vaddr=3ffb0000 size=023f8h (  9208) load[0m
+[0;32mI (107) esp_image: segment 2: paddr=0001cbc4 vaddr=40080000 size=03454h ( 13396) load[0m
+[0;32mI (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=15370h ( 86896) map[0m
+[0;32mI (144) esp_image: segment 4: paddr=00035398 vaddr=40083454 size=09b5ch ( 39772) load[0m
+[0;32mI (160) esp_image: segment 5: paddr=0003eefc vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (167) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (167) boot: Disabling RNG early entropy source...[0m
+[0;32mI (178) cpu_start: Multicore app[0m
+[0;32mI (186) cpu_start: Pro cpu start user code[0m
+[0;32mI (187) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (187) app_init: Application information:[0m
+[0;32mI (187) app_init: Project name:     TargetBoardFirmware[0m
+[0;32mI (192) app_init: App version:      1[0m
+[0;32mI (195) app_init: Compile time:     Nov 15 2025 20:38:32[0m
+[0;32mI (200) app_init: ELF file SHA256:  e8edc5d97...[0m
+[0;32mI (204) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (209) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (213) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (217) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (221) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (227) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (232) heap_init: At 3FFB2CD0 len 0002D330 (180 KiB): DRAM[0m
+[0;32mI (237) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (242) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (248) heap_init: At 4008CFB0 len 00013050 (76 KiB): IRAM[0m
+[0;33mW (254) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (266) spi_flash: detected chip: generic[0m
+[0;32mI (270) spi_flash: flash io: dio[0m
+[0;33mW (273) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (285) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (293) main_task: Started on CPU0[0m
+[0;32mI (303) main_task: Calling app_main()[0m
+[0;32mI (303) TargetBoardCore: Target Board Firmware starting (Zone1 Hit Detection)...[0m
+[0;32mI (303) TargetBoardCore: Zone 1 ADC initialized on GPIO 34 (channel 6)[0m
+[0;32mI (303) TargetBoardCore: Starting Zone 1 calibration with 50 samples...[0m
+[0;32mI (313) TargetBoardCore: [CAL] Sample 0: raw = 0[0m
+[0;32mI (373) TargetBoardCore: [CAL] Sample 1: raw = 0[0m
+[0;32mI (423) TargetBoardCore: [CAL] Sample 2: raw = 0[0m
+[0;32mI (473) TargetBoardCore: [CAL] Sample 3: raw = 0[0m
+[0;32mI (523) TargetBoardCore: [CAL] Sample 4: raw = 0[0m
+[0;32mI (573) TargetBoardCore: [CAL] Sample 5: raw = 0[0m
+[0;32mI (623) TargetBoardCore: [CAL] Sample 6: raw = 0[0m
+[0;32mI (673) TargetBoardCore: [CAL] Sample 7: raw = 0[0m
+[0;32mI (723) TargetBoardCore: [CAL] Sample 8: raw = 0[0m
+[0;32mI (773) TargetBoardCore: [CAL] Sample 9: raw = 0[0m
+[0;32mI (823) TargetBoardCore: [CAL] Sample 10: raw = 0[0m
+[0;32mI (873) TargetBoardCore: [CAL] Sample 11: raw = 0[0m
+[0;32mI (923) TargetBoardCore: [CAL] Sample 12: raw = 0[0m
+[0;32mI (973) TargetBoardCore: [CAL] Sample 13: raw = 0[0m
+[0;32mI (1023) TargetBoardCore: [CAL] Sample 14: raw = 0[0m
+[0;32mI (1073) TargetBoardCore: [CAL] Sample 15: raw = 0[0m
+[0;32mI (1123) TargetBoardCore: [CAL] Sample 16: raw = 0[0m
+[0;32mI (1173) TargetBoardCore: [CAL] Sample 17: raw = 0[0m
+[0;32mI (1223) TargetBoardCore: [CAL] Sample 18: raw = 0[0m
+[0;32mI (1273) TargetBoardCore: [CAL] Sample 19: raw = 0[0m
+[0;32mI (1323) TargetBoardCore: [CAL] Sample 20: raw = 0[0m
+[0;32mI (1373) TargetBoardCore: [CAL] Sample 21: raw = 0[0m
+[0;32mI (1423) TargetBoardCore: [CAL] Sample 22: raw = 0[0m
+[0;32mI (1473) TargetBoardCore: [CAL] Sample 23: raw = 0[0m
+[0;32mI (1523) TargetBoardCore: [CAL] Sample 24: raw = 0[0m
+[0;32mI (1573) TargetBoardCore: [CAL] Sample 25: raw = 0[0m
+[0;32mI (1623) TargetBoardCore: [CAL] Sample 26: raw = 0[0m
+[0;32mI (1673) TargetBoardCore: [CAL] Sample 27: raw = 0[0m
+[0;32mI (1723) TargetBoardCore: [CAL] Sample 28: raw = 0[0m
+[0;32mI (1773) TargetBoardCore: [CAL] Sample 29: raw = 0[0m
+[0;32mI (1823) TargetBoardCore: [CAL] Sample 30: raw = 0[0m
+[0;32mI (1873) TargetBoardCore: [CAL] Sample 31: raw = 0[0m
+[0;32mI (1923) TargetBoardCore: [CAL] Sample 32: raw = 0[0m
+[0;32mI (1973) TargetBoardCore: [CAL] Sample 33: raw = 0[0m
+[0;32mI (2023) TargetBoardCore: [CAL] Sample 34: raw = 0[0m
+[0;32mI (2073) TargetBoardCore: [CAL] Sample 35: raw = 0[0m
+[0;32mI (2123) TargetBoardCore: [CAL] Sample 36: raw = 0[0m
+[0;32mI (2173) TargetBoardCore: [CAL] Sample 37: raw = 0[0m
+[0;32mI (2223) TargetBoardCore: [CAL] Sample 38: raw = 0[0m
+[0;32mI (2273) TargetBoardCore: [CAL] Sample 39: raw = 0[0m
+[0;32mI (2323) TargetBoardCore: [CAL] Sample 40: raw = 0[0m
+[0;32mI (2373) TargetBoardCore: [CAL] Sample 41: raw = 0[0m
+[0;32mI (2423) TargetBoardCore: [CAL] Sample 42: raw = 0[0m
+[0;32mI (2473) TargetBoardCore: [CAL] Sample 43: raw = 0[0m
+[0;32mI (2523) TargetBoardCore: [CAL] Sample 44: raw = 0[0m
+[0;32mI (2573) TargetBoardCore: [CAL] Sample 45: raw = 0[0m
+[0;32mI (2623) TargetBoardCore: [CAL] Sample 46: raw = 0[0m
+[0;32mI (2673) TargetBoardCore: [CAL] Sample 47: raw = 0[0m
+[0;32mI (2723) TargetBoardCore: [CAL] Sample 48: raw = 0[0m
+[0;32mI (2773) TargetBoardCore: [CAL] Sample 49: raw = 0[0m
+[0;32mI (2823) TargetBoardCore: Zone 1 calibration complete. Baseline = 0[0m
+[0;32mI (2823) TargetBoardCore: Zone 1 hit threshold = baseline (0) + margin (300) = 300[0m
+[0;32mI (2823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (2873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (2923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (2973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (3973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (4973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (5973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (6973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (7973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (8973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (9973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (10973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (11973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (12973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (13973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14323) TargetBoardCore: Zone1 raw=16  baseline=0  delta=16  hit=no[0m
+[0;32mI (14373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (14673) TargetBoardCore: ZONE 1 HIT! raw=4095  baseline=0  delta=4095[0m
+[0;32mI (14673) TargetBoardCore: Zone1 raw=4095  baseline=0  delta=4095  hit=YES[0m
+[0;32mI (14723) TargetBoardCore: Zone1 raw=2079  baseline=0  delta=2079  hit=YES[0m
+[0;32mI (14773) TargetBoardCore: Zone1 raw=4095  baseline=0  delta=4095  hit=YES[0m
+[0;32mI (14823) TargetBoardCore: Zone1 raw=4095  baseline=0  delta=4095  hit=YES[0m
+[0;32mI (14873) TargetBoardCore: Zone1 raw=4095  baseline=0  delta=4095  hit=YES[0m
+[0;32mI (14923) TargetBoardCore: Zone1 raw=4095  baseline=0  delta=4095  hit=YES[0m
+[0;32mI (14973) TargetBoardCore: Zone1 raw=2241  baseline=0  delta=2241  hit=YES[0m
+[0;32mI (15023) TargetBoardCore: Zone1 raw=1651  baseline=0  delta=1651  hit=YES[0m
+[0;32mI (15073) TargetBoardCore: Zone 1 no longer hit. raw=127  baseline=0  delta=127[0m
+[0;32mI (15073) TargetBoardCore: Zone1 raw=127  baseline=0  delta=127  hit=no[0m
+[0;32mI (15123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (15973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (16973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (17973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (18973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19573) TargetBoardCore: Zone1 raw=208  baseline=0  delta=208  hit=no[0m
+[0;32mI (19623) TargetBoardCore: ZONE 1 HIT! raw=742  baseline=0  delta=742[0m
+[0;32mI (19623) TargetBoardCore: Zone1 raw=742  baseline=0  delta=742  hit=YES[0m
+[0;32mI (19673) TargetBoardCore: Zone 1 no longer hit. raw=0  baseline=0  delta=0[0m
+[0;32mI (19673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (19973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (20973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (21973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (22973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (23973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (24973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (25973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (26973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (27973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (28973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (29973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (30973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (31973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32623) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32673) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32723) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32773) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32823) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32873) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32923) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (32973) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33023) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33073) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33123) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33173) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33223) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33273) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33323) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33373) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33423) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33473) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33523) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33573) TargetBoardCore: Zone1 raw=0  baseline=0  delta=0  hit=no[0m
+[0;32mI (33623) TargetBoardCore: Zone1 raw

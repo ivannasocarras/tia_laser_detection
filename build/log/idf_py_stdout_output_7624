@@ -1,0 +1,31 @@
+Command: ninja all
+[1/9] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\ivann\seniordesign\target_board_firmware\build\bootloader\esp-idf\esptool_py && C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Users/ivann/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/Users/ivann/seniordesign/target_board_firmware/build/bootloader/bootloader.bin"
+Bootloader binary size 0x6680 bytes. 0x980 bytes (8%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+In file included from C:/Users/ivann/seniordesign/target_board_firmware/main/main.c:21:
+C:/Users/ivann/esp/esp-idf/components/driver/deprecated/driver/adc.h:19:2: warning: #warning "legacy adc driver is deprecated, please migrate to use esp_adc/adc_oneshot.h and esp_adc/adc_continuous.h for oneshot mode and continuous mode drivers respectively" [-Wcpp]
+   19 | #warning "legacy adc driver is deprecated, please migrate to use esp_adc/adc_oneshot.h and esp_adc/adc_continuous.h for oneshot mode and continuous mode drivers respectively"
+      |  ^~~~~~~
+C:/Users/ivann/seniordesign/target_board_firmware/main/main.c: In function 'init_zone1_adc':
+C:/Users/ivann/seniordesign/target_board_firmware/main/main.c:95:5: warning: 'ADC_ATTEN_DB_11' is deprecated [-Wdeprecated-declarations]
+   95 |     adc1_config_channel_atten(ZONE1_ADC_CHANNEL, ADC_ATTEN_DB_11);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/Users/ivann/esp/esp-idf/components/driver/deprecated/driver/adc_types_legacy.h:8,
+                 from C:/Users/ivann/esp/esp-idf/components/driver/deprecated/driver/adc.h:15:
+C:/Users/ivann/esp/esp-idf/components/hal/include/hal/adc_types.h:51:5: note: declared here
+   51 |     ADC_ATTEN_DB_11 __attribute__((deprecated)) = ADC_ATTEN_DB_12,  ///<This is deprecated, it behaves the same as `ADC_ATTEN_DB_12`
+      |     ^~~~~~~~~~~~~~~
+[5/9] Linking C static library esp-idf\main\libmain.a
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+[7/9] Linking CXX executable TargetBoardFirmware.elf
+[8/9] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated C:/Users/ivann/seniordesign/target_board_firmware/build/TargetBoardFirmware.bin
+[9/9] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\ivann\seniordesign\target_board_firmware\build\esp-idf\esptool_py && C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Users/ivann/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Users/ivann/seniordesign/target_board_firmware/build/partition_table/partition-table.bin C:/Users/ivann/seniordesign/target_board_firmware/build/TargetBoardFirmware.bin"
+TargetBoardFirmware.bin binary size 0x2f0f0 bytes. Smallest app partition is 0x100000 bytes. 0xd0f10 bytes (82%) free.

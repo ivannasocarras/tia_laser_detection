@@ -1,0 +1,658 @@
+Command: C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ivann\esp\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\ivann\seniordesign\target_board_firmware\build\TargetBoardFirmware.elf C:\Users\ivann\seniordesign\target_board_firmware\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ivann\esp\esp-idf\tools\idf.py' '-p' 'COM3'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Nov 15 2025 20:39:42[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a61ch ( 42524) map[0m
+[0;32mI (103) esp_image: segment 1: paddr=0001a644 vaddr=3ffb0000 size=023f8h (  9208) load[0m
+[0;32mI (107) esp_image: segment 2: paddr=0001ca44 vaddr=40080000 size=035d4h ( 13780) load[0m
+[0;32mI (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=1524ch ( 86604) map[0m
+[0;32mI (144) esp_image: segment 4: paddr=00035274 vaddr=400835d4 size=099dch ( 39388) load[0m
+[0;32mI (160) esp_image: segment 5: paddr=0003ec58 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (166) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (166) boot: Disabling RNG early entropy source...[0m
+[0;32mI (178) cpu_start: Multicore app[0m
+[0;32mI (186) cpu_start: Pro cpu start user code[0m
+[0;32mI (186) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (186) app_init: Application information:[0m
+[0;32mI (186) app_init: Project name:     TargetBoardFirmware[0m
+[0;32mI (191) app_init: App version:      1[0m
+[0;32mI (195) app_init: Compile time:     Nov 15 2025 20:38:32[0m
+[0;32mI (200) app_init: ELF file SHA256:  bbb6900b9...[0m
+[0;32mI (204) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (208) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (212) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (216) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (220) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (226) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (231) heap_init: At 3FFB2CC8 len 0002D338 (180 KiB): DRAM[0m
+[0;32mI (237) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (242) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (248) heap_init: At 4008CFB0 len 00013050 (76 KiB): IRAM[0m
+[0;33mW (254) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (266) spi_flash: detected chip: generic[0m
+[0;32mI (269) spi_flash: flash io: dio[0m
+[0;33mW (272) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (284) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (292) main_task: Started on CPU0[0m
+[0;32mI (302) main_task: Calling app_main()[0m
+[0;32mI (302) RawADC: ADC init on GPIO 34 (channel 6)[0m
+[0;32mI (302) RawADC: Raw ADC viewer starting. Shine laser on OP950 and watch raw + volts.[0m
+[0;32mI (302) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (1112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (1312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (1512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (1712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (1912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (2112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (2312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (2512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (2712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (2912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (3112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (3312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (3512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (3712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (3912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (4112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (4312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (4512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (4712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (4912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (5112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (5312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (5512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (5712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (5912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (6112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (6312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (6512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (6712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (6912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (7112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (7312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (7512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (7712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (7912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (8112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (8312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (8512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (8712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (8912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (9112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (9312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (9512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (9712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (9912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (10112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (10312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (10512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (10712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (10912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (11112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (11312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (11512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (11712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (11912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (12112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (12312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (12512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (12712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (12912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (13112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (13312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (13512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (13712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (13912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (14112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (14312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (14512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (14712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (14912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (15112) RawADC: raw= 112  V=0.090 V  hit=no[0m
+[0;32mI (15312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (15512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (15712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (15912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (16112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (16312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (16512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (16712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (16912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (17112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (17312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (17512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (17712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (17912) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (18112) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (18312) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (18512) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (18712) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (18912) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (19112) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (19312) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (19512) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (19712) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (19912) RawADC: raw=4095  V=3.300 V  hit=YES[0m
+[0;32mI (20112) RawADC: raw=1710  V=1.378 V  hit=YES[0m
+[0;32mI (20312) RawADC: raw= 853  V=0.687 V  hit=YES[0m
+[0;32mI (20512) RawADC: raw= 297  V=0.239 V  hit=no[0m
+[0;32mI (20712) RawADC: raw=  58  V=0.047 V  hit=no[0m
+[0;32mI (20912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (21112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (21312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (21512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (21712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (21912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (22112) RawADC: raw= 318  V=0.256 V  hit=no[0m
+[0;32mI (22312) RawADC: raw= 127  V=0.102 V  hit=no[0m
+[0;32mI (22512) RawADC: raw= 192  V=0.155 V  hit=no[0m
+[0;32mI (22712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (22912) RawADC: raw=  41  V=0.033 V  hit=no[0m
+[0;32mI (23112) RawADC: raw= 128  V=0.103 V  hit=no[0m
+[0;32mI (23312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (23512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (23712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (23912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (24112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (24312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (24512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (24712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (24912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (25112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (25312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (25512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (25712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (25912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (26112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (26312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (26512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (26712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (26912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (27112) RawADC: raw= 124  V=0.100 V  hit=no[0m
+[0;32mI (27312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (27512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (27712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (27912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (28112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (28312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (28512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (28712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (28912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (29112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (29312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (29512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (29712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (29912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (30112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (30312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (30512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (30712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (30912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (31112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (31312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (31512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (31712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (31912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (32112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (32312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (32512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (32712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (32912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (33112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (33312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (33512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (33712) RawADC: raw=  98  V=0.079 V  hit=no[0m
+[0;32mI (33912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (34112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (34312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (34512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (34712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (34912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (35112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (35312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (35512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (35712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (35912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (36112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (36312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (36512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (36712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (36912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (37112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (37312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (37512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (37712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (37912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (38112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (38312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (38512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (38712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (38912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (39112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (39312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (39512) RawADC: raw=  48  V=0.039 V  hit=no[0m
+[0;32mI (39712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (39912) RawADC: raw= 432  V=0.348 V  hit=no[0m
+[0;32mI (40112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (40312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (40512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (40712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (40912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (41112) RawADC: raw=  49  V=0.039 V  hit=no[0m
+[0;32mI (41312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (41512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (41712) RawADC: raw=  80  V=0.064 V  hit=no[0m
+[0;32mI (41912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (42112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (42312) RawADC: raw= 706  V=0.569 V  hit=YES[0m
+[0;32mI (42512) RawADC: raw= 146  V=0.118 V  hit=no[0m
+[0;32mI (42712) RawADC: raw=  16  V=0.013 V  hit=no[0m
+[0;32mI (42912) RawADC: raw= 179  V=0.144 V  hit=no[0m
+[0;32mI (43112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (43312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (43512) RawADC: raw=  82  V=0.066 V  hit=no[0m
+[0;32mI (43712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (43912) RawADC: raw=  80  V=0.064 V  hit=no[0m
+[0;32mI (44112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (44312) RawADC: raw= 506  V=0.408 V  hit=YES[0m
+[0;32mI (44512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (44712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (44912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (45112) RawADC: raw=  48  V=0.039 V  hit=no[0m
+[0;32mI (45312) RawADC: raw= 102  V=0.082 V  hit=no[0m
+[0;32mI (45512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (45712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (45912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (46112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (46312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (46512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (46712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (46912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (47112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (47312) RawADC: raw=  58  V=0.047 V  hit=no[0m
+[0;32mI (47512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (47712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (47912) RawADC: raw=  23  V=0.019 V  hit=no[0m
+[0;32mI (48112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (48312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (48512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (48712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (48912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (49112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (49312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (49512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (49712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (49912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (50112) RawADC: raw=  29  V=0.023 V  hit=no[0m
+[0;32mI (50312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (50512) RawADC: raw=1301  V=1.048 V  hit=YES[0m
+[0;32mI (50712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (50912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (51112) RawADC: raw=  42  V=0.034 V  hit=no[0m
+[0;32mI (51312) RawADC: raw= 369  V=0.297 V  hit=no[0m
+[0;32mI (51512) RawADC: raw= 246  V=0.198 V  hit=no[0m
+[0;32mI (51712) RawADC: raw= 113  V=0.091 V  hit=no[0m
+[0;32mI (51912) RawADC: raw=  81  V=0.065 V  hit=no[0m
+[0;32mI (52112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (52312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (52512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (52712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (52912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (53112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (53312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (53512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (53712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (53912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (54112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (54312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (54512) RawADC: raw=  99  V=0.080 V  hit=no[0m
+[0;32mI (54712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (54912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (55112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (55312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (55512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (55712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (55912) RawADC: raw= 110  V=0.089 V  hit=no[0m
+[0;32mI (56112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (56312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (56512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (56712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (56912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (57112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (57312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (57512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (57712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (57912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (58112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (58312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (58512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (58712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (58912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (59112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (59312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (59512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (59712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (59912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (60112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (60312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (60512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (60712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (60912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (61112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (61312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (61512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (61712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (61912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (62112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (62312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (62512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (62712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (62912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (63112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (63312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (63512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (63712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (63912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (64112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (64312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (64512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (64712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (64912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (65112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (65312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (65512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (65712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (65912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (66112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (66312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (66512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (66712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (66912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (67112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (67312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (67512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (67712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (67912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (68112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (68312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (68512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (68712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (68912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (69112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (69312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (69512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (69712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (69912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (70112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (70312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (70512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (70712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (70912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (71112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (71312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (71512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (71712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (71912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (72112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (72312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (72512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (72712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (72912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (73112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (73312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (73512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (73712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (73912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (74112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (74312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (74512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (74712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (74912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (75112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (75312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (75512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (75712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (75912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (76112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (76312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (76512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (76712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (76912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (77112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (77312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (77512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (77712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (77912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (78112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (78312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (78512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (78712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (78912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (79112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (79312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (79512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (79712) RawADC: raw=  16  V=0.013 V  hit=no[0m
+[0;32mI (79912) RawADC: raw=  82  V=0.066 V  hit=no[0m
+[0;32mI (80112) RawADC: raw= 471  V=0.380 V  hit=no[0m
+[0;32mI (80312) RawADC: raw= 530  V=0.427 V  hit=YES[0m
+[0;32mI (80512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (80712) RawADC: raw= 114  V=0.092 V  hit=no[0m
+[0;32mI (80912) RawADC: raw= 351  V=0.283 V  hit=no[0m
+[0;32mI (81112) RawADC: raw= 423  V=0.341 V  hit=no[0m
+[0;32mI (81312) RawADC: raw= 496  V=0.400 V  hit=no[0m
+[0;32mI (81512) RawADC: raw= 484  V=0.390 V  hit=no[0m
+[0;32mI (81712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (81912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (82112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (82312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (82512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (82712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (82912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (83112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (83312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (83512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (83712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (83912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (84112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (84312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (84512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (84712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (84912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (85112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (85312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (85512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (85712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (85912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (86112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (86312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (86512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (86712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (86912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (87112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (87312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (87512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (87712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (87912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (88112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (88312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (88512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (88712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (88912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (89112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (89312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (89512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (89712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (89912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (90112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (90312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (90512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (90712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (90912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (91112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (91312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (91512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (91712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (91912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (92112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (92312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (92512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (92712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (92912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (93112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (93312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (93512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (93712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (93912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (94112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (94312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (94512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (94712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (94912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (95112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (95312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (95512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (95712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (95912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (96112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (96312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (96512) RawADC: raw=  12  V=0.010 V  hit=no[0m
+[0;32mI (96712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (96912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (97112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (97312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (97512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (97712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (97912) RawADC: raw=  64  V=0.052 V  hit=no[0m
+[0;32mI (98112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (98312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (98512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (98712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (98912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (99112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (99312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (99512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (99712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (99912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (100112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (100312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (100512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (100712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (100912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (101112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (101312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (101512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (101712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (101912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (102112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (102312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (102512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (102712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (102912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (103112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (103312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (103512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (103712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (103912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (104112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (104312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (104512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (104712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (104912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (105112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (105312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (105512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (105712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (105912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (106112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (106312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (106512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (106712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (106912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (107112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (107312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (107512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (107712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (107912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (108112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (108312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (108512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (108712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (108912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (109112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (109312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (109512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (109712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (109912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (110112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (110312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (110512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (110712) RawADC: raw=  26  V=0.021 V  hit=no[0m
+[0;32mI (110912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (111112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (111312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (111512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (111712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (111912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (112112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (112312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (112512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (112712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (112912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (113112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (113312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (113512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (113712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (113912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (114112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (114312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (114512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (114712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (114912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (115112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (115312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (115512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (115712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (115912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (116112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (116312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (116512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (116712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (116912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (117112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (117312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (117512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (117712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (117912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (118112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (118312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (118512) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (118712) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (118912) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (119112) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (119312) RawADC: raw=   0  V=0.000 V  hit=no[0m
+[0;32mI (119512) RawADC: raw=   0  V=0.000 V  hit=no[0m

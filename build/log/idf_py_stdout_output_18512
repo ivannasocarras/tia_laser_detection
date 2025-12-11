@@ -1,0 +1,485 @@
+Command: C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ivann\esp\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\ivann\seniordesign\target_board_firmware\build\TargetBoardFirmware.elf C:\Users\ivann\seniordesign\target_board_firmware\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ivann\esp\tools\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ivann\esp\esp-idf\tools\idf.py' '-p' 'COM3'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Nov 15 2025 20:39:42[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a2a0h ( 41632) map[0m
+[0;32mI (103) esp_image: segment 1: paddr=0001a2c8 vaddr=3ffb0000 size=023f8h (  9208) load[0m
+[0;32mI (106) esp_image: segment 2: paddr=0001c6c8 vaddr=40080000 size=03950h ( 14672) load[0m
+[0;32mI (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=145cch ( 83404) map[0m
+[0;32mI (143) esp_image: segment 4: paddr=000345f4 vaddr=40083950 size=09660h ( 38496) load[0m
+[0;32mI (158) esp_image: segment 5: paddr=0003dc5c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (165) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (165) boot: Disabling RNG early entropy source...[0m
+[0;32mI (176) cpu_start: Multicore app[0m
+[0;32mI (184) cpu_start: Pro cpu start user code[0m
+[0;32mI (184) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (185) app_init: Application information:[0m
+[0;32mI (185) app_init: Project name:     TargetBoardFirmware[0m
+[0;32mI (189) app_init: App version:      1[0m
+[0;32mI (193) app_init: Compile time:     Nov 15 2025 20:38:32[0m
+[0;32mI (198) app_init: ELF file SHA256:  32c4634ee...[0m
+[0;32mI (202) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (207) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (210) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (214) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (219) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (225) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (230) heap_init: At 3FFB2CC0 len 0002D340 (180 KiB): DRAM[0m
+[0;32mI (235) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (240) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (246) heap_init: At 4008CFB0 len 00013050 (76 KiB): IRAM[0m
+[0;33mW (252) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (264) spi_flash: detected chip: generic[0m
+[0;32mI (268) spi_flash: flash io: dio[0m
+[0;33mW (271) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (283) main_task: Started on CPU0[0m
+[0;32mI (293) main_task: Calling app_main()[0m
+[0;32mI (293) TargetBoardBlink: Target Board Firmware started. Blinking LED on GPIO 2[0m
+[0;32mI (293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (1293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (1793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (2293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (2793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (3293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (3793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (4293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (4793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (5293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (5793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (6293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (6793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (7293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (7793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (8293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (8793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (9293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (9793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (10293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (10793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (11293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (11793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (12293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (12793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (13293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (13793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (14293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (14793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (15293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (15793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (16293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (16793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (17293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (17793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (18293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (18793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (19293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (19793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (20293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (20793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (21293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (21793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (22293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (22793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (23293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (23793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (24293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (24793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (25293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (25793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (26293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (26793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (27293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (27793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (28293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (28793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (29293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (29793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (30293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (30793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (31293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (31793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (32293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (32793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (33293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (33793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (34293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (34793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (35293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (35793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (36293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (36793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (37293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (37793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (38293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (38793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (39293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (39793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (40293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (40793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (41293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (41793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (42293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (42793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (43293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (43793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (44293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (44793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (45293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (45793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (46293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (46793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (47293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (47793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (48293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (48793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (49293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (49793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (50293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (50793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (51293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (51793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (52293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (52793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (53293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (53793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (54293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (54793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (55293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (55793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (56293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (56793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (57293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (57793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (58293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (58793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (59293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (59793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (60293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (60793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (61293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (61793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (62293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (62793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (63293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (63793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (64293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (64793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (65293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (65793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (66293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (66793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (67293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (67793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (68293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (68793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (69293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (69793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (70293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (70793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (71293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (71793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (72293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (72793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (73293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (73793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (74293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (74793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (75293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (75793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (76293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (76793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (77293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (77793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (78293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (78793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (79293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (79793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (80293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (80793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (81293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (81793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (82293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (82793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (83293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (83793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (84293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (84793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (85293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (85793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (86293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (86793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (87293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (87793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (88293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (88793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (89293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (89793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (90293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (90793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (91293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (91793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (92293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (92793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (93293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (93793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (94293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (94793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (95293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (95793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (96293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (96793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (97293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (97793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (98293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (98793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (99293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (99793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (100293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (100793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (101293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (101793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (102293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (102793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (103293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (103793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (104293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (104793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (105293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (105793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (106293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (106793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (107293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (107793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (108293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (108793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (109293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (109793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (110293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (110793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (111293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (111793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (112293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (112793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (113293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (113793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (114293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (114793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (115293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (115793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (116293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (116793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (117293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (117793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (118293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (118793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (119293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (119793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (120293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (120793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (121293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (121793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (122293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (122793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (123293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (123793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (124293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (124793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (125293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (125793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (126293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (126793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (127293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (127793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (128293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (128793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (129293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (129793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (130293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (130793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (131293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (131793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (132293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (132793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (133293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (133793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (134293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (134793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (135293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (135793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (136293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (136793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (137293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (137793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (138293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (138793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (139293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (139793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (140293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (140793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (141293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (141793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (142293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (142793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (143293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (143793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (144293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (144793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (145293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (145793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (146293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (146793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (147293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (147793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (148293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (148793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (149293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (149793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (150293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (150793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (151293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (151793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (152293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (152793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (153293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (153793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (154293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (154793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (155293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (155793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (156293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (156793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (157293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (157793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (158293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (158793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (159293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (159793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (160293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (160793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (161293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (161793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (162293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (162793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (163293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (163793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (164293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (164793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (165293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (165793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (166293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (166793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (167293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (167793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (168293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (168793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (169293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (169793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (170293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (170793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (171293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (171793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (172293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (172793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (173293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (173793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (174293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (174793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (175293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (175793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (176293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (176793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (177293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (177793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (178293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (178793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (179293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (179793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (180293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (180793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (181293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (181793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (182293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (182793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (183293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (183793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (184293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (184793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (185293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (185793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (186293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (186793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (187293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (187793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (188293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (188793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (189293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (189793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (190293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (190793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (191293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (191793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (192293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (192793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (193293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (193793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (194293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (194793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (195293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (195793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (196293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (196793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (197293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (197793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (198293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (198793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (199293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (199793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (200293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (200793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (201293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (201793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (202293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (202793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (203293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (203793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (204293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (204793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (205293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (205793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (206293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (206793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (207293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (207793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (208293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (208793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (209293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (209793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (210293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (210793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (211293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (211793) TargetBoardBlink: LED is now OFF[0m
+[0;32mI (212293) TargetBoardBlink: LED is now ON[0m
+[0;32mI (212793) TargetBoardBlink: LED is now OFF[0m
